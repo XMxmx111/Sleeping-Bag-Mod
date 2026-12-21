@@ -1,8 +1,8 @@
-package com.example.sleepingbagmod;
+package com.xmxmx111.sleepingbagmod;
 
-import com.example.sleepingbagmod.blocks.BlockSleepingBag;
-import com.example.sleepingbagmod.init.ModBlocks;
-import com.example.sleepingbagmod.init.ModItems;
+import com.xmxmx111.sleepingbagmod.blocks.BlockSleepingBag;
+import com.xmxmx111.sleepingbagmod.init.ModBlocks;
+import com.xmxmx111.sleepingbagmod.init.ModItems;
 import net.minecraft.client.renderer.block.statemap.StateMap;
 import net.minecraft.client.resources.model.ModelResourceLocation;
 import net.minecraftforge.client.model.ModelLoader;

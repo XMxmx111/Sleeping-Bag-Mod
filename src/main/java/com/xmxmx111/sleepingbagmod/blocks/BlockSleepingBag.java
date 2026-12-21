@@ -1,6 +1,6 @@
-package com.example.sleepingbagmod.blocks;
+package com.xmxmx111.sleepingbagmod.blocks;
 
-import com.example.sleepingbagmod.init.ModItems;
+import com.xmxmx111.sleepingbagmod.init.ModItems;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.Entity;
 import net.minecraft.util.BlockPos;

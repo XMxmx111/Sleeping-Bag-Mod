@@ -1,6 +1,6 @@
-package com.example.sleepingbagmod;
+package com.xmxmx111.sleepingbagmod;
 
-import com.example.sleepingbagmod.blocks.BlockSleepingBag;
+import com.xmxmx111.sleepingbagmod.blocks.BlockSleepingBag;
 import net.minecraft.block.Block;
 import net.minecraft.world.World;
 import net.minecraftforge.event.entity.player.PlayerSetSpawnEvent;
