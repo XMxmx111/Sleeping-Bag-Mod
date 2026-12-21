@@ -44,8 +44,6 @@ public class SleepingBagMod
     @EventHandler
     public void init(FMLInitializationEvent event)
     {
-		// some example code
-        System.out.println("DIRT BLOCK >> "+Blocks.dirt.getUnlocalizedName());
         GameRegistry.addRecipe(new ItemStack(ModItems.sleeping_bag),"AAA",'A',Blocks.wool);
     }
 }
