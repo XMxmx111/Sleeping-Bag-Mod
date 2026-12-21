@@ -4,5 +4,7 @@
   "package": "com.xmxmx111.sleepingbagmod.mixin",
   "refmap": "mixins.sleepingbagmod.refmap.json",
   "compatibilityLevel": "JAVA_8",
-  "mixins": []
+  "mixins": [
+    "MixinEntityPlayer"
+  ]
 }

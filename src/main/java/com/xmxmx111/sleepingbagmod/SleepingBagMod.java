@@ -21,7 +21,6 @@ public class SleepingBagMod
     @EventHandler
     public void preInit(FMLPreInitializationEvent event)
     {
-        ModEvents modEvents = new ModEvents();
         ModItems.sleeping_bag.setUnlocalizedName("sleepingBag");
         ModItems.sleeping_bag.setTextureName(MODID + ":sleeping_bag");
         ModItems.sleeping_bag.setCreativeTab(CreativeTabs.tabDecorations);
@@ -31,13 +30,11 @@ public class SleepingBagMod
         ModBlocks.sleeping_bag.setHardness(0.2F);
         GameRegistry.registerItem(ModItems.sleeping_bag, "sleeping_bag_item", MODID);
         GameRegistry.registerBlock(ModBlocks.sleeping_bag, "sleeping_bag");
-        MinecraftForge.EVENT_BUS.register(modEvents);
     }
 
     @EventHandler
     public void init(FMLInitializationEvent event)
     {
-        System.out.println("DIRT BLOCK >> "+Blocks.dirt.getUnlocalizedName());
         GameRegistry.addRecipe(new ItemStack(ModItems.sleeping_bag),"AAA",'A',Blocks.wool);
     }
 }
