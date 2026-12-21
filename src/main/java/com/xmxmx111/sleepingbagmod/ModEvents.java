@@ -1,4 +1,4 @@
-package com.example.sleepingbagmod;
+package com.xmxmx111.sleepingbagmod;
 
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.event.entity.player.PlayerWakeUpEvent;

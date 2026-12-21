@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.3",
+  "package": "com.xmxmx111.sleepingbagmod.mixin",
+  "refmap": "mixins.sleepingbagmod.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": []
+}

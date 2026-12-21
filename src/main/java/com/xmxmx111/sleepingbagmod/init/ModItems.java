@@ -1,6 +1,6 @@
-package com.example.sleepingbagmod.init;
+package com.xmxmx111.sleepingbagmod.init;
 
-import com.example.sleepingbagmod.items.ItemSleepingBag;
+import com.xmxmx111.sleepingbagmod.items.ItemSleepingBag;
 import net.minecraft.item.Item;
 
 public class ModItems

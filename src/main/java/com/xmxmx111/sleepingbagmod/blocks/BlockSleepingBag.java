@@ -1,6 +1,6 @@
-package com.example.sleepingbagmod.blocks;
+package com.xmxmx111.sleepingbagmod.blocks;
 
-import com.example.sleepingbagmod.init.ModItems;
+import com.xmxmx111.sleepingbagmod.init.ModItems;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import net.minecraft.block.BlockBed;

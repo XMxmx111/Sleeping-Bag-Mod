@@ -1,7 +1,7 @@
-package com.example.sleepingbagmod.items;
+package com.xmxmx111.sleepingbagmod.items;
 
-import com.example.sleepingbagmod.blocks.BlockSleepingBag;
-import com.example.sleepingbagmod.init.ModBlocks;
+import com.xmxmx111.sleepingbagmod.blocks.BlockSleepingBag;
+import com.xmxmx111.sleepingbagmod.init.ModBlocks;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemBed;
 import net.minecraft.item.ItemStack;

@@ -21,9 +21,9 @@ buildscript {
 apply plugin: 'forge'
 
 version = "1.0"
-group= "com.yourname.modid" // http://maven.apache.org/guides/mini/guide-naming-conventions.html
-archivesBaseName = "modid"
+group= "com.xmxmx111.sleepingbagmod" // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 def modid = "sleepingbagmod"
+archivesBaseName = modid
 
 minecraft {
     version = "1.7.10-10.13.4.1614-1.7.10"
@@ -80,6 +80,7 @@ def unimixinsVersion = "0.1.20"
 
 dependencies {
     compile("com.github.LegacyModdingMC.UniMixins:unimixins-all-1.7.10:$unimixinsVersion:dev")
+    annotationProcessor("com.github.LegacyModdingMC.UniMixins:unimixins-all-1.7.10:$unimixinsVersion:dev")
 }
 
 // Exclude conflicting transitive dependencies.
@@ -121,7 +122,7 @@ jar {
             // registered.
             // Note: the previous two properties aren't required for the early
             // interface.
-            'FMLCorePlugin': 'io.github.legacymoddingmc.unimixins.example.ExampleCore',
+            //'FMLCorePlugin': 'io.github.legacymoddingmc.unimixins.example.ExampleCore',
             
             // If your mod also contains a Forge mod (marked by a @Mod annotation),
             // these need to be set or it will get ignored.

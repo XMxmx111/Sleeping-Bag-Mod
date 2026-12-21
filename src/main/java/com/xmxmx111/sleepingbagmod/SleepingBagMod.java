@@ -1,7 +1,7 @@
-package com.example.sleepingbagmod;
+package com.xmxmx111.sleepingbagmod;
 
-import com.example.sleepingbagmod.init.ModBlocks;
-import com.example.sleepingbagmod.init.ModItems;
+import com.xmxmx111.sleepingbagmod.init.ModBlocks;
+import com.xmxmx111.sleepingbagmod.init.ModItems;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.registry.GameRegistry;
 import net.minecraft.creativetab.CreativeTabs;
@@ -37,7 +37,6 @@ public class SleepingBagMod
     @EventHandler
     public void init(FMLInitializationEvent event)
     {
-		// some example code
         System.out.println("DIRT BLOCK >> "+Blocks.dirt.getUnlocalizedName());
         GameRegistry.addRecipe(new ItemStack(ModItems.sleeping_bag),"AAA",'A',Blocks.wool);
     }
