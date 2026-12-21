@@ -15,6 +15,8 @@ import net.minecraftforge.fml.common.Mod.EventHandler;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 
 import static net.minecraft.block.Block.soundTypeCloth;
 
@@ -36,9 +38,20 @@ public class SleepingBagMod
         ModBlocks.sleeping_bag.setStepSound(soundTypeCloth);
         GameRegistry.registerItem(ModItems.sleeping_bag, "sleeping_bag_item");
         GameRegistry.registerBlock(ModBlocks.sleeping_bag, "sleeping_bag");
+
+        if (event.getSide().isClient())
+        {
+            registerModels();
+        }
+
+        MinecraftForge.EVENT_BUS.register(modEvents);
+    }
+
+    @SideOnly(Side.CLIENT)
+    private void registerModels()
+    {
         ModelLoader.setCustomModelResourceLocation(ModItems.sleeping_bag, 0, new ModelResourceLocation(MODID + ":sleeping_bag", "inventory"));
         ModelLoader.setCustomStateMapper(ModBlocks.sleeping_bag, (new StateMap.Builder()).ignore(BlockSleepingBag.OCCUPIED).build());
-        MinecraftForge.EVENT_BUS.register(modEvents);
     }
 
     @EventHandler
